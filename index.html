@@ -1,68 +1,295 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sahar Azan · Support</title>
-<meta name="description" content="Help for Sahar Azan: the Azan, prayer times, Hijri date and how to reach us.">
-<style>
-  /* Sukoon tokens (DESIGN.md). Host this file as-is: no scripts, no trackers. */
-  :root {
-    --marble: #FFF8EA; --ink: #323D25; --ink2: #4F5640; --ink3: #6B6E55;
-    --hairline: #EBE3C6; --sandstone: #56643F;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --marble: #262E1C; --ink: #FFEFD2; --ink2: #D2CF9A; --ink3: #A3AC8C;
-      --hairline: #3A4630; --sandstone: #A9B48F;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--marble); color: var(--ink);
-    font: 400 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink3); }
-  h1 { font-weight: 500; font-size: 34px; letter-spacing: -.01em; line-height: 1.15; margin: 8px 0 12px; }
-  h2 { font-weight: 500; font-size: 20px; margin: 40px 0 8px; }
-  p, li { color: var(--ink2); }
-  ul { padding-left: 20px; }
-  a { color: var(--sandstone); }
-  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 13px; color: var(--ink3); }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sahar: Azan, prayer times, Quran and Qibla</title>
+<meta name="description" content="Sahar Azan is a calm prayer app: the Azan, prayer times, Quran, duas, dhikr and Qibla. No ads, no tracking. Coming soon to Android and iPhone.">
+<meta name="theme-color" content="#FFF8EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171814" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://saharazan.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sahar">
+<meta property="og:title" content="Sahar: the call to prayer, kept calm">
+<meta property="og:description" content="Sahar Azan is a calm prayer app: the Azan, prayer times, Quran, duas, dhikr and Qibla. No ads, no tracking. Coming soon to Android and iPhone.">
+<meta property="og:url" content="https://saharazan.com/">
+<meta property="og:image" content="https://saharazan.com/assets/img/og-sahar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sahar: a crescent over the horizon, and the app’s prayer times on a phone">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(d){d.className='js';var t;try{t=localStorage.getItem('theme')}catch(e){}d.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})(document.documentElement);</script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/live.js" defer></script>
+<script src="assets/js/wow.js" defer></script>
+<link rel="stylesheet" href="assets/css/wow.css">
 </head>
 <body>
-<main>
-  <div class="label">Sahar Azan</div>
-  <h1>Help and support</h1>
-  <p>Write to us at <a href="mailto:support@saharazan.com">support@saharazan.com</a>. Please tell us your phone
-    model, its system version, your city and what happened. A screenshot helps.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-96.png" width="32" height="32" alt="">Sahar</a>
+    <nav aria-label="Main">
+      <a class="wide" href="#azan">Azan</a>
+      <a class="wide" href="#times">Prayer times</a>
+      <a class="wide" href="#quran">Quran</a>
+      <a class="wide" href="#story">Story</a>
+      <a class="wide" href="#faq">FAQ</a>
+      <a href="privacy/">Privacy</a>
+      <a href="support/">Support</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Use dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg></button>
+  </div>
+</header>
+<main id="main">
 
-  <h2>The Azan did not play (Android)</h2>
-  <p>Open More › Settings › Azan &amp; alerts › Azan reliability check and finish every step: exact alarms,
-    notifications, battery limits and, on some phones, autostart. Then play a test Azan with the screen locked.</p>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="pill">Coming soon to Android and iPhone</p>
+      <h1>The call to prayer, kept calm.</h1>
+      <p class="lead">Sahar Azan (<span class="ar" lang="ar">سحر</span>) brings the Azan, prayer times, the Quran, duas, dhikr and the Qibla into one quiet place. No ads. No tracking.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#azan">See what is inside</a>
+        <a class="btn btn-line" href="#privacy">Our privacy promise</a>
+      </div>
+      <p class="quiet">No account. Your location stays on your phone.</p>
+    </div>
+    <div class="stage">
+      <svg class="arch" viewBox="0 0 500 570" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
+  <path d="M20 570 V270 C20 150.0 105.0 105.0 180.0 72 C215 56 238 38 250 14.0 C262 38 285 56 320.0 72 C395.0 105.0 480 150.0 480 270 V570 Z" style="fill:var(--arch)"/>
+  <path d="M34 570 V270 C34 157.0 113.4 116.2 184.2 86 C215 70 238 52 250 31.5 C262 52 285 70 315.8 86 C386.6 116.2 466 157.0 466 270 V570" style="fill:none;stroke:var(--arch-line);stroke-width:1.5"/>
+  <path d="M44 570 V270 C44 162.0 119.4 124.2 187.2 96 C215 80 238 62 250 44.0 C262 62 285 80 312.8 96 C380.6 124.2 456 162.0 456 270 V570" style="fill:none;stroke:var(--arch-line);stroke-width:1;stroke-dasharray:2 7"/>
+  <path d="M20 470 C110 432 190 440 262 468 S410 480 480 438 V570 H20Z" style="fill:var(--land1)"/>
+  <path d="M20 522 C130 492 230 530 330 522 S440 500 480 508 V570 H20Z" style="fill:var(--land2)"/>
+</svg>
+      <figure class="phone p-back android s-azan"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/azan-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/azan-light.webp" width="600" height="1298" alt="The Azan screen at Maghrib, showing the phrase being called in Arabic with its meaning, Come to success" fetchpriority="high"></picture></div></figure>
+      <figure class="phone p-front iphone"><div class="body"><span class="island"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/today-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/today-light.webp" width="600" height="1298" alt="The Today screen: Maghrib is next, with a countdown, a desert sky and the list of prayer times" fetchpriority="high"></picture></div></figure>
+    </div>
+  </div>
+  <nav class="strip" aria-label="What is inside">
+    <ul class="wrap">
+      <li><a href="#azan">Azan</a></li><li><a href="#times">Prayer times</a></li><li><a href="#quran">Quran</a></li><li><a href="#duas">Duas and dhikr</a></li><li><a href="#qibla">Qibla</a></li><li><a href="#ramadan">Ramadan</a></li><li><a href="#languages">15 languages</a></li>
+    </ul>
+  </nav>
+</div>
 
-  <h2>The Azan on iPhone</h2>
-  <ul>
-    <li>When the phone is locked or the app is closed, the notification plays the opening Takbir. Tap it to hear the
-      full Azan.</li>
-    <li>Allow notifications for Sahar, and check that Silent or Focus mode is not hiding them.</li>
-    <li>Open the app from time to time so that upcoming alerts stay scheduled.</li>
-  </ul>
+<section class="sec" id="privacy" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <p class="eyebrow reveal">The privacy promise</p>
+    <h2 id="privacy-h" class="statement reveal"><span>No ads. No tracking.</span> <span>Your prayers are</span> <span>your own.</span></h2>
+    <ul class="grid4">
+      <li class="reveal"><h3>No account</h3><p>Nothing to sign up for. The app never asks for your name, email or phone number.</p></li>
+      <li class="reveal" style="--d:70ms"><h3>Location stays put</h3><p>It is used only to work out prayer times and the Qibla, on your phone. Or choose a city by hand.</p></li>
+      <li class="reveal" style="--d:140ms"><h3>No analytics</h3><p>The app contains no advertising or analytics code. We do not sell or share data.</p></li>
+      <li class="reveal" style="--d:210ms"><h3>Works offline</h3><p>Prayer times, Qibla, the Quran text and duas need no internet. It is used to download, such as a recitation you choose to play.</p></li>
+    </ul>
+    <a class="more" href="privacy/">Read the full privacy policy</a>
+  </div>
+</section>
 
-  <h2>Prayer times differ from my masjid</h2>
-  <p>Times are worked out on your phone from your location. In Settings › Prayer times you can change the
-    calculation method and the Asr method, or adjust any prayer by minutes. Where they differ, follow your masjid.</p>
+<section class="sec amanah" id="amanah" aria-labelledby="amanah-h">
+  <div class="wrap">
+    <p class="trust ar reveal" lang="ar" dir="rtl">أَمَانَة</p>
+    <p class="eyebrow reveal">Our amanah</p>
+    <h2 id="amanah-h" class="reveal">Built by a Muslim, for Muslims who want to grow a little better, every day.</h2>
+    <p class="lead reveal">Sahar is an amanah, a trust, not just a product. So here is our promise to you.</p>
+    <ul class="pledges">
+      <li class="reveal"><h3>We will not add ads.</h3><p>Nothing will ever come between you and your prayer to sell you something.</p></li>
+      <li class="reveal" style="--d:90ms"><h3>We will not sell your data.</h3><p>The app collects none, and your location stays on your phone.</p></li>
+      <li class="reveal" style="--d:180ms"><h3>We will keep listening.</h3><p>Tell us what is wrong or missing, and we will do our best to put it right.</p></li>
+    </ul>
+    <p class="seal reveal">Keep us in your duas.</p>
+  </div>
+</section>
 
-  <h2>The Hijri date is a day off</h2>
-  <p>It follows the moon sighting where you are. You can move it a day earlier or later in Settings.</p>
+<section class="band sec" id="azan" aria-labelledby="azan-h">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow reveal">The Azan</p>
+        <h2 id="azan-h" class="reveal">Heard, and understood.</h2>
+        <p class="lead reveal">While the Azan plays, the screen shows each phrase in Arabic with its meaning in large, plain words. A prayer mat slowly unrolls with the recitation.</p>
+        <div class="platforms">
+          <div class="card reveal"><h3>On Android</h3><p>The full Azan at prayer time, even with your phone locked. Stop and Mute are on the lock screen.</p></div>
+          <div class="card reveal" style="--d:90ms"><h3>On iPhone</h3><p>Locked or closed, a notification plays the opening Takbir. Tap it to hear the full Azan. With the app open, it plays in the app.</p></div>
+        </div>
+        <ul class="rows"><li class="reveal"><h3>Your choice for each prayer</h3><p>Azan, notification or silent, plus a reminder 10, 15 or 30 minutes before.</p></li><li class="reveal"><h3>One Azan for all five prayers</h3><p>Without the extra Fajr line.</p></li><li class="reveal"><h3>A reliability check for Android</h3><p>Some phones pause apps to save battery. The check guides you through the settings, and you can play a test Azan with the screen locked.</p></li></ul>
+      </div>
+      <div class="visual reveal">
+        <figure class="phone android s-azan"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/azan-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/azan-light.webp" width="600" height="1298" alt="The Azan screen with Mute and Stop buttons and a prayer mat unrolling in the corner" loading="lazy" decoding="async"></picture></div></figure>
+      </div>
+    </div>
+    <div class="phrases">
+      <p class="eyebrow reveal">What is being called</p>
+      <ol><li class="reveal" style="--d:0ms"><p class="ar" lang="ar" dir="rtl">اللّٰهُ أَكْبَرُ</p><strong>Allah is the Greatest</strong></li><li class="reveal" style="--d:90ms"><p class="ar" lang="ar" dir="rtl">أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰه</p><strong>No god but Allah</strong></li><li class="reveal" style="--d:180ms"><p class="ar" lang="ar" dir="rtl">أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللّٰه</p><strong>Muhammad is His Messenger</strong></li><li class="reveal" style="--d:0ms"><p class="ar" lang="ar" dir="rtl">حَيَّ عَلَى الصَّلَاة</p><strong>Come to prayer</strong></li><li class="reveal" style="--d:90ms"><p class="ar" lang="ar" dir="rtl">حَيَّ عَلَى الْفَلَاح</p><strong>Come to success</strong></li><li class="reveal" style="--d:180ms"><p class="ar" lang="ar" dir="rtl">لَا إِلٰهَ إِلَّا اللّٰه</p><strong>No god but Allah</strong></li></ol>
+    </div>
+  </div>
+</section>
 
-  <h2>Rights holders</h2>
-  <p>If you hold rights in a recitation, text, translation or font used in the app and want a change or removal,
-    write to the address above and we will act promptly.</p>
+<section class="sec" id="times" aria-labelledby="times-h">
+  <div class="wrap split flip">
+    <div>
+      <p class="eyebrow reveal">Prayer times</p>
+      <h2 id="times-h" class="reveal">Your whole day, on one screen.</h2>
+      <p class="lead reveal">The next prayer, a countdown, and a small sky where the sun travels toward it. Times are calculated on your phone for where you are.</p>
+      <ul class="rows"><li class="reveal"><h3>Set up for your region</h3><p>Calculation method and Asr (Hanafi or Shafi&#39;i) are chosen automatically. Change either in Settings, or adjust any prayer by minutes to match your masjid.</p></li><li class="reveal"><h3>Never shown early</h3><p>Prayer times are rounded up to the minute.</p></li><li class="reveal"><h3>Hijri date and month calendar</h3><p>Adjustable to your local moon sighting.</p></li><li class="reveal"><h3>Nafl times</h3><p>Tahajjud, Ishraq and Duha, with optional reminders.</p></li><li class="reveal"><h3>A private prayer tracker</h3><p>Optional, and it stays on your phone.</p></li><li class="reveal"><h3>Home-screen widget on Android</h3><p>Your next prayer, without opening the app.</p></li></ul>
+    </div>
+    <div class="visual reveal">
+      <figure class="phone iphone"><div class="body"><span class="island"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/today-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/today-light.webp" width="600" height="1298" alt="Today in Sahar Azan: Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha for Pune, with the next prayer highlighted" loading="lazy" decoding="async"></picture></div></figure>
+    </div>
+  </div>
+</section>
 
-  <footer><a href="/privacy/">Privacy policy</a> · Sahar Azan (سحر)</footer>
+<section class="sec tinted" id="quran" aria-labelledby="quran-h">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow reveal">Quran</p>
+      <h2 id="quran-h" class="reveal">Read it. Hear it, word by word.</h2>
+      <p class="lead reveal">Listen to five reciters, with each word lighting up as it is recited.</p>
+      <ul class="rows"><li class="reveal"><h3>Your script, your layout</h3><p>Uthmani or IndoPak, ayah by ayah or as Mushaf pages.</p></li><li class="reveal"><h3>Translations</h3><p>English (Yusuf Ali) and Urdu (Jalandhry).</p></li><li class="reveal"><h3>Listening</h3><p>Repeat, playback speed and a sleep timer. Recitations are kept on your phone after the first play.</p></li><li class="reveal"><h3>A habit that stays yours</h3><p>Search, bookmarks, daily reading goals, streaks and khatm plans.</p></li><li class="reveal"><h3>Easy on the eyes</h3><p>Light, sepia and night pages.</p></li></ul>
+    </div>
+    <div class="pair reveal">
+      <figure class="phone iphone s-light"><div class="body"><span class="island"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><img src="assets/img/quran-light.webp" width="600" height="1298" alt="The Quran reader on a light page: Surah Al-Mulk in Arabic with its English translation" loading="lazy" decoding="async"></div></figure>
+      <figure class="phone android s-dark"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><img src="assets/img/quran-dark.webp" width="600" height="1298" alt="The same surah on the night page" loading="lazy" decoding="async"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="duas" aria-labelledby="duas-h">
+  <div class="wrap split flip">
+    <div>
+      <p class="eyebrow reveal">Duas and dhikr</p>
+      <h2 id="duas-h" class="reveal">Words for every moment.</h2>
+      <p class="lead reveal">Morning, evening, after-prayer and before-sleep adhkar, and everyday duas for food, travel, home and masjid, illness, worry, family and more, from Hisn al-Muslim and the sources it cites.</p>
+      <p class="note reveal">Arabic with transliteration; meanings in English, Urdu and Hindi.</p>
+      <div class="duo">
+        <div class="card reveal">
+          <p class="eyebrow">When it rains</p>
+          <p class="ar" lang="ar" dir="rtl">اللَّهُمَّ صَيِّبًا نَافِعًا</p>
+          <p class="say">Allahumma sayyiban nafi&#39;a</p>
+          <p>O Allah, make it a beneficial rain.</p>
+          <small>Bukhari 1032</small>
+        </div>
+        <div class="card tasbih-card reveal" style="--d:90ms">
+          <p class="eyebrow">Tasbih counter</p>
+          <button class="tasbih" type="button" aria-label="Count. 33 left of 33">
+            <svg viewBox="0 0 148 148" aria-hidden="true"><circle class="t" cx="74" cy="74" r="68"/><circle class="v" cx="74" cy="74" r="68" pathLength="100"/></svg>
+            <b>33</b><span>left of 33</span>
+          </button>
+          <span id="tasbih-said" class="skip" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);top:auto;padding:0"></span>
+          <p lang="ar" dir="rtl" class="ar">سُبْحَانَ اللّٰه</p>
+          <button class="link-btn" id="tasbih-reset" type="button">Reset</button>
+        </div>
+      </div>
+    </div>
+    <div class="visual reveal">
+      <figure class="phone android"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/duas-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/duas-light.webp" width="600" height="1298" alt="Duas grouped by moment: sleep and waking, home and masjid, food and drink, travel, worry and more" loading="lazy" decoding="async"></picture></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec tinted" id="qibla" aria-labelledby="qibla-h">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow reveal">Qibla</p>
+      <h2 id="qibla-h" class="reveal">Turn, until you feel it.</h2>
+      <p class="lead reveal">A clear compass that points to Makkah, with a gentle vibration when you face the Qibla.</p>
+      <p class="note reveal">Needs a phone with a compass. The direction is worked out on your phone.</p>
+    </div>
+    <div class="visual reveal">
+      <figure class="phone iphone"><div class="body"><span class="island"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><picture><source srcset="assets/img/qibla-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/qibla-light.webp" width="600" height="1298" alt="The Qibla compass aligned toward Makkah, reading You are facing the Qibla" loading="lazy" decoding="async"></picture></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec night" id="ramadan" aria-labelledby="ramadan-h">
+  <div class="wrap split flip">
+    <div>
+      <p class="eyebrow reveal">Ramadan</p>
+      <h2 id="ramadan-h" class="reveal">When the month arrives, the app changes with it.</h2>
+      <p class="lead reveal">Today counts down to Iftar, then to the end of Sehri, under a sky of lanterns.</p>
+      <ul class="rows"><li class="reveal"><h3>Sehri and Iftar for your city</h3><p>With a timetable you can share as a picture.</p></li><li class="reveal"><h3>A gentle Sehri wake-up</h3><p>A soft sound with Snooze. On Android it rings as an alarm; on iPhone it is a notification.</p></li><li class="reveal"><h3>Quiet reminders</h3><p>For Taraweeh, Zakat al-Fitr and the last ten nights.</p></li></ul>
+    </div>
+    <div class="pair reveal">
+      <figure class="phone iphone s-light"><div class="body"><span class="island"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><img src="assets/img/ramadan.webp" width="600" height="1298" alt="Today during Ramadan: a countdown to Iftar under a sunset sky with hanging lanterns" loading="lazy" decoding="async"></div></figure>
+      <figure class="phone android s-night"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><img src="assets/img/ramadan-azan.webp" width="600" height="1298" alt="The Azan screen at Iftar during Ramadan: a night sky, gold Arabic and a red prayer mat" loading="lazy" decoding="async"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec tinted" id="languages" aria-labelledby="lang-h">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow reveal">Languages</p>
+      <h2 id="lang-h" class="reveal">Fifteen languages, each in its own script.</h2>
+      <ul class="langs reveal"><li><b lang="en" dir="ltr">English</b><small>English</small></li><li><b lang="ur" dir="rtl">اردو</b><small>Urdu</small></li><li><b lang="hi" dir="ltr">हिन्दी</b><small>Hindi</small></li><li><b lang="ar" dir="rtl">العربية</b><small>Arabic</small></li><li><b lang="bn" dir="ltr">বাংলা</b><small>Bengali</small></li><li><b lang="id" dir="ltr">Bahasa Indonesia</b><small>Indonesian</small></li><li><b lang="tr" dir="ltr">Türkçe</b><small>Turkish</small></li><li><b lang="fr" dir="ltr">Français</b><small>French</small></li><li><b lang="fa" dir="rtl">فارسی</b><small>Persian</small></li><li><b lang="ms" dir="ltr">Bahasa Melayu</b><small>Malay</small></li><li><b lang="ru" dir="ltr">Русский</b><small>Russian</small></li><li><b lang="sw" dir="ltr">Kiswahili</b><small>Swahili</small></li><li><b lang="ha" dir="ltr">Hausa</b><small>Hausa</small></li><li><b lang="de" dir="ltr">Deutsch</b><small>German</small></li><li><b lang="so" dir="ltr">Soomaali</b><small>Somali</small></li></ul>
+      <p class="note reveal">The app is available in these languages. Dua meanings are in English, Urdu and Hindi; Quran translations in English and Urdu.</p>
+    </div>
+    <div class="visual reveal">
+      <figure class="phone android s-light"><div class="body"><span class="hole"></span><span class="sb" aria-hidden="true"><span>5:57</span><svg viewBox="0 0 62 14"><path d="M1 10h2.6v3H1zm4.3-2.5h2.6V13H5.3zM9.6 5h2.6v8H9.6zm4.3-3h2.6v11h-2.6z"/><path d="M28 13.2 20.6 5.4a10.6 10.6 0 0 1 14.8 0z"/><rect x="40" y="2.5" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="42" y="4.5" width="12" height="6" rx="1.5"/><rect x="59.3" y="5.5" width="1.8" height="4" rx=".9" opacity=".5"/></svg></span><img src="assets/img/today-ur.webp" width="600" height="1298" alt="The Today screen in Urdu, laid out from right to left" loading="lazy" decoding="async"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec story" id="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <p class="eyebrow reveal">From the founder</p>
+    <h2 id="story-h" class="reveal">I built the app I was looking for.</h2>
+    <p class="body reveal">I&rsquo;m Sohail, a developer and a mentor who trains people in a range of technologies. Somewhere between my own development work and my mentoring, I went looking through the Islamic apps in the stores.</p>
+    <p class="body reveal">So many of them carried <strong>ads</strong>. The few without ads often <strong>missed the features I wanted</strong>. That gap became the idea for Sahar: <strong>one calm place</strong> for the Azan, prayer times, the Quran, duas and the Qibla, with <strong>no ads and no tracking</strong>.</p>
+    <p class="body reveal">It is still growing, and I would love to hear what you need from it. Please keep me and this work in your duas.</p>
+    <p class="sign reveal">Sohail</p>
+    <p class="role reveal">Founder of Sahar &middot; developer and mentor</p>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div><h2 id="faq-h">Questions, answered plainly.</h2></div>
+    <div><details><summary>When can I get Sahar Azan?</summary><p>It is not released yet. It is coming soon to Android and iPhone.</p></details><details><summary>Does the full Azan play when my phone is locked?</summary><p>On Android, yes: the full Azan is made to play at prayer time with the phone locked, with Stop and Mute on the lock screen. Some phones pause apps to save battery, so the Azan reliability check guides you through the settings, and you can play a test Azan.</p></details><details><summary>What happens on iPhone?</summary><p>When the phone is locked or the app is closed, a notification plays the opening Takbir (up to 30 seconds). Tap it to hear the full Azan. With the app open at prayer time, the Azan plays in the app. Open the app from time to time so upcoming alerts stay scheduled.</p></details><details><summary>The times differ from my masjid. What can I do?</summary><p>The calculation method and Asr (Hanafi or Shafi&#39;i) are chosen automatically for your region. You can change either in Settings, or adjust any prayer by minutes. Where they differ, follow your masjid.</p></details><details><summary>Does it work without internet?</summary><p>Prayer times, the Qibla, the Quran text and duas work without internet. Recitations download when you first play them and are then kept on your phone.</p></details><details><summary>Do I need an account, or have to share my location?</summary><p>There is no account. You can use your approximate location, which stays on your phone, or choose a city by hand.</p></details><details><summary>Are there ads or tracking?</summary><p>No ads, no analytics, no tracking.</p></details><details><summary>Does the Qibla compass work on every phone?</summary><p>It needs a phone with a compass. Hold the phone flat, away from metal.</p></details></div>
+  </div>
+</section>
+
+<section class="closing sec" aria-labelledby="end-h">
+  <div class="wrap">
+    <div class="dawn reveal">
+      <svg class="moonrise" viewBox="0 0 100 92" aria-hidden="true" focusable="false">
+        <defs><mask id="cres"><rect width="100" height="92" fill="#fff"/><circle cx="59" cy="32" r="20" fill="#000"/></mask></defs>
+        <g class="moon"><circle cx="48" cy="41" r="22" mask="url(#cres)"/></g>
+        <path class="h1" pathLength="1" d="M20 71H80"/><path class="h2" pathLength="1" d="M30 80H70"/>
+      </svg>
+      <p class="ar" lang="ar" dir="rtl">سحر</p>
+      <h2 id="end-h">Coming soon to Android and iPhone.</h2>
+      <p class="lead">Have a question, or something you would like us to know? Write to us.</p>
+      <div class="actions"><a class="btn btn-primary" href="mailto:support@saharazan.com">support@saharazan.com</a></div>
+      <p class="note share">In the app, a &ldquo;Pass the good on&rdquo; button in Settings shares Sahar Azan with the people you care about.</p>
+    </div>
+  </div>
+</section>
+
 </main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <a class="brand" href="./"><img src="assets/img/icon-96.png" width="32" height="32" alt="" loading="lazy">Sahar</a>
+      <nav aria-label="Footer">
+        <a href="privacy/">Privacy policy</a>
+        <a href="support/">Help and support</a>
+        <a href="mailto:support@saharazan.com">support@saharazan.com</a>
+      </nav>
+    </div>
+    <div class="fine">
+      <p>Prayer times are calculated on your phone; they may differ from your local masjid by a few minutes.</p>
+      <p>The Azan is recited by Sheikh Mishary Rashid Alafasy; all rights to the recording belong to him and its publisher. Quran text from Tanzil.net.</p>
+      <p>Android is a trademark of Google LLC. iPhone is a trademark of Apple Inc.</p>
+      <p>Sahar Azan (<span lang="ar" class="ar">سحر</span>) · saharazan.com</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
