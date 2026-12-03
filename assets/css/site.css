@@ -336,7 +336,7 @@ html:not(.js) .theme { display: none; }
 
 /* ── Brand and top space ──────────────────────────────────────── */
 .brand { font-size: 1.25rem; letter-spacing: -.01em; }
-@media (min-width: 900px) { .hero > .wrap { min-height: min(760px, calc(100svh - 68px)); padding-top: 0; } .hero { padding-top: 16px; } }
+@media (min-width: 900px) { .hero > .wrap { min-height: calc(100svh - 84px); padding-top: 0; } .hero { padding-top: 16px; } }
 
 /* ── The tour: one phone stays, the sections pass it ──────────── */
 .tour { position: relative; }
