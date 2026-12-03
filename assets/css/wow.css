@@ -182,3 +182,6 @@
 .share-btn:focus-visible { outline: 2px solid #FFF3D8; outline-offset: 3px; }
 .shared { margin: 0; min-height: 1.4em; font-size: .9375rem; color: #232B19; font-weight: 500; }
 @media (prefers-reduced-motion: reduce) { .share-btn:active { transform: none; opacity: .8; } .share-btn .arrow { transform: none !important; } }
+
+/* The hero ends cleanly, straight into the promise. */
+.hero { padding-bottom: 24px; }
