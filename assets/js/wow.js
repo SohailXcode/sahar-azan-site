@@ -93,10 +93,6 @@
     queued = false;
     const r = scene.getBoundingClientRect();
     const p = clamp((68 - r.top) / (r.height - (innerHeight - 68)));
-    // Nothing of the scene shows under the hero: the pop-ups arrive only as it takes the screen.
-    const here = ease(clamp((innerHeight * .5 - r.top) / (innerHeight * .5 - 68)));
-    box.style.opacity = here;
-    hint.style.visibility = here > .6 ? '' : 'hidden';
     // Each interruption is swept outward in turn.
     pieces.forEach((q, i) => {
       const t = ease(clamp((p - .04 - i * .055) / .22));
