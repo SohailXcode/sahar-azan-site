@@ -196,3 +196,6 @@
 .story .go:active { transform: scale(.96); transition-duration: .1s; }
 @media (prefers-reduced-motion: reduce) { .story .go, .story .go svg { transition: background-color .2s, opacity .2s; } .story .go:active { transform: none; opacity: .7; } .story .go:hover svg { transform: none; } }
 @media (max-width: 360px) { .story .links { gap: 8px; } .story .go { padding: 0 14px; gap: 6px; font-size: .875rem; } }
+
+/* The privacy scene starts below the first screen, however tall the window. */
+@media (min-width: 900px) { .sec.cleared { margin-top: max(40px, calc(100svh - 830px)); } }
