@@ -170,3 +170,15 @@
   .js .dawn.in .moonrise path { stroke-dashoffset: 0; }
 }
 .dawn .moonrise { display: block; margin: 0 auto; }
+
+/* ── Share the barakah: only the arrow leaves its tray ────────── */
+.barakah { margin-top: 18px; display: grid; justify-items: center; gap: 10px; }
+.share-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1px solid rgb(255 243 216 / .55); background: rgb(22 28 18 / .72); color: #FFF3D8; font: 600 1rem Inter, system-ui, sans-serif; cursor: pointer; touch-action: manipulation; transition: transform .45s var(--spring), background-color .2s; }
+.share-btn:active { transform: scale(.96); transition-duration: .1s; }
+.share-btn svg { width: 21px; height: 21px; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.share-btn .arrow { transition: transform .5s var(--spring); will-change: transform; }
+@media (hover: hover) { .share-btn:hover { background: rgb(22 28 18 / .9); } .share-btn:hover .arrow { transform: translateY(-2px); } }
+.share-btn:active .arrow, .share-btn:focus-visible .arrow { transform: translateY(-3.5px); transition-duration: .14s; }
+.share-btn:focus-visible { outline: 2px solid #FFF3D8; outline-offset: 3px; }
+.shared { margin: 0; min-height: 1.4em; font-size: .9375rem; color: #232B19; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .share-btn:active { transform: none; opacity: .8; } .share-btn .arrow { transform: none !important; } }

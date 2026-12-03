@@ -127,3 +127,20 @@
   const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { grid.classList.add('drawn'); o.disconnect(); } }, { threshold: .25 });
   o.observe(grid);
 })();
+
+// "Share the barakah": the phone's or browser's own share sheet; where there is none, the link is copied.
+(() => {
+  const b = document.querySelector('.share-btn');
+  if (!b) return;
+  const said = b.parentElement.querySelector('.shared');
+  const data = { title: 'Sahar', text: 'Sahar: the Azan, prayer times, Quran and Qibla. No ads, no tracking.', url: 'https://saharazan.com/' };
+  b.addEventListener('click', async () => {
+    said.textContent = '';
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(data.url); said.textContent = 'Link copied. Send it to someone you care about.'; }
+    } catch (e) {
+      if (e.name !== 'AbortError') said.textContent = 'Share this link: saharazan.com';
+    }
+  });
+})();
