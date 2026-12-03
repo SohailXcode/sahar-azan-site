@@ -94,7 +94,7 @@
     const r = scene.getBoundingClientRect();
     const p = clamp((68 - r.top) / (r.height - (innerHeight - 68)));
     // Hidden while the hero is on screen: they fade in once their own section is half way up.
-    box.style.opacity = ease(clamp((innerHeight * .5 - r.top) / (innerHeight * .5 - 68)));
+    box.style.opacity = text.style.opacity = ease(clamp((innerHeight * .5 - r.top) / (innerHeight * .5 - 68)));
     // Each interruption is swept outward in turn.
     pieces.forEach((q, i) => {
       const t = ease(clamp((p - .04 - i * .055) / .22));
